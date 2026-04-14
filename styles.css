@@ -1,0 +1,135 @@
+body {
+    background-color: black;
+    color: white;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: "Joystix", sans-serif;
+    font-size: 80px;
+    text-align: center;
+}
+
+.title {
+    width: 1600px;
+    height: 100px;
+    margin: 0 auto;
+    margin-top: -40px;
+    margin-bottom: 49px;
+}
+
+.calculator {
+    width: 600px;
+    height: 700px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #1a1a1a;
+    box-shadow: 0 0 20px rgba(255, 127, 42, 0.2); /* Orange glow */
+    border: 1px solid #333;
+}
+
+#display {
+    background: #000;
+    font-size: 35px;
+    padding: 20px;
+    text-align: right;
+    max-width: 28ch; /* Max width of 28 characters */
+    overflow: hidden;
+    white-space: nowrap;
+    color: #ff7f2a; 
+    font-family: "Courier New", monospace; 
+    border-radius: 8px;
+    text-shadow: 0 0 5px #ff7f2a, 0 0 10px #ff7f2a; /* Orange glow for display text */
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 15px;
+}
+
+.row {
+    display: flex;
+    flex: 1;
+    gap: 10px;
+}
+
+button {
+    flex: 1;
+    padding: 20px;
+    font-size: 1.5rem;
+    background: #444;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button#zero,
+button#one,
+button#two,
+button#three,
+button#four,
+button#five,
+button#six,
+button#seven,
+button#eight,
+button#nine,
+button#decimal {
+    background: #555;
+}
+
+button#zero:hover,
+button#one:hover,
+button#two:hover,
+button#three:hover,
+button#four:hover,
+button#five:hover,
+button#six:hover,
+button#seven:hover,
+button#eight:hover,
+button#nine:hover,
+button#decimal:hover {
+    background: #666;
+}
+
+button#add,
+button#subtract,
+button#multiply,
+button#divide,
+button#equals {
+    background: #ff7f2a;
+}
+
+button#add:hover,
+button#subtract:hover,
+button#multiply:hover,
+button#divide:hover,
+button#equals:hover {
+    background: #ff9955;
+}
+
+button#ac {
+    background: #008080;
+}
+
+button#ac:hover {
+    background: #00a3a3;
+}
+
+/* Adds a 3D effect to the buttons when they are clicked */
+button:active {
+    transform: scale(0.97);
+}
+
+@font-face {
+    font-family: "Joystix";
+    src: url("fonts/JOYSTIX.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
